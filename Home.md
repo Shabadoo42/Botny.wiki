@@ -1,1 +1,1 @@
-Welcome to the Botny wiki!
+BOTNY Automated Garden
